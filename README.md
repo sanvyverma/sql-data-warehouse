@@ -16,6 +16,8 @@ This project demonstrates industry best practices in **data engineering** and **
 
 This project follows the **Medallion Architecture**, consisting of three layers:
 
+![Data Architecture](docs/architecture_diagram.png)
+
 | Layer | Purpose | Object Type | Load Method | Transformations |
 |-------|---------|-------------|-------------|------------------|
 |  **Bronze** | Raw, unprocessed data as-is from sources (for traceability & debugging) | Table | Full Load (Truncate & Insert) | None |
